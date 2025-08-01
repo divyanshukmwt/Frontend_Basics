@@ -1,0 +1,1076 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+@font-face {
+  font-family: inter;
+  src: url(Inter_18pt-Regular.ttf);
+}
+@font-face {
+  font-family: playfair;
+  src: url(PlayfairDisplay-Italic.ttf);
+}
+main #view1 {
+  height: 670px;
+  position: relative;
+  overflow: hidden;
+}
+main #view1 img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transform: scale(1.25) translateY(10%);
+  transform-origin: center;
+}
+main #view1 #view1nav {
+  position: absolute;
+  display: flex;
+  justify-content: space-between;
+  top: 0;
+  left: 0;
+  width: 100%;
+  color: white;
+  background: transparent;
+}
+main #view1 #view1nav1 {
+  position: relative;
+  padding-left: 3rem;
+}
+main #view1 #view1nav1 #box {
+  position: absolute;
+  left: 12%;
+  bottom: 40%;
+  height: 13px;
+  width: 13px;
+  background-color: transparent;
+  border-top: 1px solid white;
+  border-left: 1px solid white;
+}
+main #view1 #view1nav4 {
+  position: relative;
+  padding-right: 3rem;
+}
+main #view1 #view1nav4 #box {
+  position: absolute;
+  right: 40%;
+  bottom: 40%;
+  height: 13px;
+  width: 13px;
+  background-color: transparent;
+  border-top: 1px solid white;
+  border-right: 1px solid white;
+}
+main #view1 #view1nav1,
+main #view1 #view1nav4 {
+  padding-top: 2.4rem;
+}
+main #view1 #view1nav1 h1,
+main #view1 #view1nav4 h1 {
+  font-family: inter;
+  font-size: 1.1rem;
+}
+main #view1 #view1nav1 h2,
+main #view1 #view1nav4 h2 {
+  display: none;
+}
+main #view1 #view1nav2,
+main #view1 #view1nav3 {
+  display: none;
+}
+main #view1 #view1svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  width: 4rem;
+  height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.3);
+  gap: 0.1vw;
+}
+main #view1 #view1svg svg {
+  width: 1.5rem;
+  aspect-ratio: 1/1;
+}
+main #view1 #view1textContainer {
+  position: absolute;
+  width: 100%;
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+main #view1 #view1text1 h1 {
+  color: white;
+  font-family: inter;
+  font-size: 4vw;
+}
+main #view1 #view1text2 {
+  margin-top: -6vw;
+  margin-bottom: -10vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main #view1 #view1text2 h1 {
+  font-family: inter;
+  color: white;
+  font-size: 13vw;
+  letter-spacing: -1vw;
+}
+main #view1 #view1text2 #view1text2svg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+  flex-shrink: 0;
+  width: 25vw;
+  height: 25vw;
+}
+main #view1 #view1text2 #view1text2svg svg {
+  width: 100%;
+  height: 100%;
+}
+main #view1 #view1text3 {
+  margin-bottom: -6vw;
+}
+main #view1 #view1text3 h1 {
+  font-family: playfair;
+  font-size: 11vw;
+  color: #ffe4ae;
+  font-weight: 100;
+}
+main #view1 #box1 {
+  z-index: 4;
+  position: absolute;
+  left: 5%;
+  bottom: 5%;
+  height: 13px;
+  width: 13px;
+  background-color: transparent;
+  border-bottom: 1px solid white;
+  border-left: 1px solid white;
+}
+main #view1 #box2 {
+  z-index: 4;
+  position: absolute;
+  right: 5%;
+  bottom: 5%;
+  height: 13px;
+  width: 13px;
+  background-color: transparent;
+  border-bottom: 1px solid white;
+  border-right: 1px solid white;
+}
+main #view2 {
+  width: 100%;
+  background-color: #f1f1f1;
+}
+main #view2 #view2topsvg svg {
+  width: 100%;
+}
+main #view2 #view2toptext {
+  padding: 0rem 2rem;
+  padding-top: 3rem;
+}
+main #view2 #view2toptext #view2topsvg svg {
+  width: 100%;
+  aspect-ratio: 1/1;
+}
+main #view2 #view2toptext #view2toptext1 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+main #view2 #view2toptext #view2toptext1 h1 {
+  font-family: inter;
+  font-size: 1rem;
+}
+main #view2 #view2toptext #view2toptext1 h2 {
+  font-family: inter;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #6a6a6b;
+}
+main #view2 #view2toptext #view2toptextsvg {
+  padding-top: 4vw;
+}
+main #view2 #view2toptext #view2toptext2 {
+  padding-top: 3vw;
+}
+main #view2 #view2toptext #view2toptext2 h1 {
+  font-family: inter;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.1rem;
+}
+main #view2 #view2toptext #view2toptext3 {
+  margin-top: -0.5vw;
+}
+main #view2 #view2toptext #view2toptext3 h1 {
+  font-family: inter;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.1rem;
+  line-height: 1;
+}
+main #view3 {
+  background-color: #f1f1f1;
+  width: 100%;
+}
+main #view3 #view3left {
+  padding: 2rem 2rem;
+}
+main #view3 #view3left #view3leftimg img {
+  border-radius: 10px;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main #view3 #view3left #view3text1 {
+  padding: 2rem 0;
+}
+main #view3 #view3left #view3text1 h1 {
+  font-family: inter;
+  font-weight: 300;
+  font-size: 0.9rem;
+}
+main #view3 #view3left #view3text2 {
+  display: flex;
+  gap: 1rem;
+}
+main #view3 #view3left #view3text2 #view3text2img {
+  width: 12%;
+}
+main #view3 #view3left #view3text2 #view3text2img img {
+  border-radius: 50%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main #view3 #view3left #view3text2 #view3text2main {
+  width: 88%;
+}
+main #view3 #view3left #view3text2 #view3text2main #view3text2head {
+  display: flex;
+  align-items: center;
+}
+main #view3 #view3left #view3text2 #view3text2main #view3text2head h1 {
+  padding-right: 0.5rem;
+  font-family: inter;
+  font-size: 0.8rem;
+}
+main #view3 #view3left #view3text2 #view3text2main #view3text2head span {
+  color: #6a6a6b;
+}
+main #view3 #view3left #view3text2 #view3text2main #view3text2mid {
+  padding: 1rem 0;
+  width: 97%;
+}
+main #view3 #view3left #view3text2 #view3text2main #view3text2mid h1 {
+  font-family: inter;
+  font-size: 1rem;
+  font-weight: 300;
+}
+main #view3 #view3left #view3text2 #view3text2main #view3text2bottom h1 {
+  font-family: inter;
+  font-size: 0.8rem;
+}
+main #view3 #view3right {
+  padding: 2rem 2rem;
+}
+main #view3 #view3right #view3righttop {
+  width: 100%;
+  position: relative;
+}
+main #view3 #view3right #view3righttop img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 10px;
+}
+main #view3 #view3right #view3righttop #view3rightimgtop {
+  display: inline-flex;
+  width: 45%;
+  max-width: -moz-fit-content;
+  max-width: fit-content;
+  gap: 0.5rem;
+  align-items: center;
+  border-radius: 50px;
+  position: absolute;
+  top: 2%;
+  left: 2%;
+  padding: 0.2rem 0.2rem;
+  background-color: white;
+}
+main #view3 #view3right #view3righttop #view3rightimgtop img {
+  width: 20%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 50%;
+}
+main #view3 #view3right #view3righttop #view3rightimgtop h1 {
+  font-family: inter;
+  font-size: 0.8rem;
+}
+main #view3 #view3right #view3righttop #view3rightimgtop #greendot {
+  position: absolute;
+  z-index: 2;
+  width: 0.6rem;
+  height: 0.6rem;
+  background-color: #8be26b;
+  border-radius: 50%;
+  left: 15%;
+  top: 10%;
+}
+main #view3 #view3right #view3rightbottom {
+  padding-top: 1rem;
+  width: 90%;
+  margin-left: 1rem;
+}
+main #view3 #view3right #view3rightbottom #view3rightbottom1 h1 {
+  font-family: inter;
+  font-size: 1rem;
+}
+main #view3 #view3right #view3rightbottom #view3rightbottom2 {
+  padding-top: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+main #view3 #view3right #view3rightbottom #view3rightbottom2 h1 {
+  width: 76%;
+  font-family: inter;
+  font-size: 0.9rem;
+  font-weight: 300;
+  line-height: 1.3rem;
+}
+main #view3 #view3right #view3rightbottom #view3rightbottom2 i {
+  padding: 0.7rem 0.7rem;
+  border-radius: 50%;
+  background-color: black;
+  color: white;
+}
+main #view3 #view3right #view3rightbottom3 {
+  padding-top: 4rem;
+  padding-bottom: 1rem;
+  margin-left: -1rem;
+  border-bottom: 2px solid black;
+  display: flex;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+main #view3 #view3right #view3rightbottom3 h1 {
+  font-family: inter;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+main #view3 #view3right #view3rightbottom3 i {
+  padding-left: 1rem;
+}
+main #view4 {
+  height: 117vh;
+}
+main #view4 #view4imgs {
+  height: 100%;
+  position: relative;
+}
+main #view4 #view4imgs #mainview4 {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+main #view4 #view4imgs #view4main {
+  position: absolute;
+  top: 0;
+  padding: 4rem 0;
+}
+main #view4 #view4imgs #view4main #view4left {
+  padding: 0rem 1.5rem;
+}
+main #view4 #view4imgs #view4main #view4left #view4lefttop #view4top1 h1 {
+  font-family: inter;
+  font-size: 2rem;
+  color: white;
+  font-weight: 500;
+}
+main #view4 #view4imgs #view4main #view4left #view4lefttop #view4top2 {
+  padding: 1rem 0;
+}
+main #view4 #view4imgs #view4main #view4left #view4lefttop #view4top2 h1 {
+  color: #999999;
+  font-family: inter;
+  font-size: 1rem;
+  font-weight: 500;
+}
+main #view4 #view4imgs #view4main #view4left #view4leftbottom {
+  padding-top: 2rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid white;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+main #view4 #view4imgs #view4main #view4left #view4leftbottom h1 {
+  font-family: inter;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+}
+main #view4 #view4imgs #view4main #view4left #view4leftbottom i {
+  font-weight: 400;
+  padding-left: 1rem;
+}
+main #view4 #view4imgs #view4main #view4right {
+  padding-top: 3rem;
+}
+main #view4 #view4imgs #view4main #view4right .view4elem {
+  border-bottom: 1px solid #424242;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 1.5rem;
+}
+main #view4 #view4imgs #view4main #view4right .view4elem .view4elemtop {
+  width: 20%;
+}
+main #view4 #view4imgs #view4main #view4right .view4elem .view4elemtop img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 10px;
+}
+main #view4 #view4imgs #view4main #view4right .view4elemmid {
+  width: 80%;
+}
+main #view4 #view4imgs #view4main #view4right .view4elemmid h1 {
+  font-family: inter;
+  font-size: 1rem;
+  color: white;
+}
+main #view4 #view4imgs #view4main #view4right .view4elemmid h2 {
+  padding-top: 1rem;
+  font-family: inter;
+  font-size: 0.8rem;
+  color: #999999;
+}
+main #view4 #view4imgs #view4main #view4right .view4elemend {
+  width: 20%;
+}
+main #view4 #view4imgs #view4main #view4right .view4elemend h1 {
+  font-family: inter;
+  font-size: 1rem;
+  color: #6a6a6b;
+}
+main #view4 #view4imgs #view4box1 {
+  z-index: 4;
+  top: 2%;
+  left: 6%;
+  position: absolute;
+  height: 13px;
+  width: 13px;
+  background-color: transparent;
+  border-top: 1px solid white;
+  border-left: 1px solid white;
+}
+main #view4 #view4imgs #view4box2 {
+  z-index: 4;
+  top: 2%;
+  right: 6%;
+  position: absolute;
+  height: 13px;
+  width: 13px;
+  background-color: transparent;
+  border-top: 1px solid white;
+  border-right: 1px solid white;
+}
+main #view4 #view4imgs #view4box3 {
+  z-index: 4;
+  bottom: 2%;
+  left: 6%;
+  position: absolute;
+  height: 13px;
+  width: 13px;
+  background-color: transparent;
+  border-bottom: 1px solid white;
+  border-left: 1px solid white;
+}
+main #view4 #view4imgs #view4box4 {
+  z-index: 4;
+  bottom: 2%;
+  right: 6%;
+  position: absolute;
+  height: 13px;
+  width: 13px;
+  background-color: transparent;
+  border-bottom: 1px solid white;
+  border-right: 1px solid white;
+}
+main #view5 {
+  padding-top: 3rem;
+}
+main #view5 #view5top {
+  padding: 0rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+main #view5 #view5top h1 {
+  text-align: center;
+  font-family: inter;
+  font-size: 1.9rem;
+  font-weight: 600;
+}
+main #view5 #view5top h2 {
+  text-align: center;
+  padding-top: 1rem;
+  font-family: inter;
+  font-size: 1rem;
+  font-weight: 400;
+  color: #6a6a6b;
+}
+main #view5 #photos1 #photos1left #photos1lefttopimg {
+  padding-top: 1rem;
+  position: relative;
+  width: 100%;
+  height: 40vh;
+}
+main #view5 #photos1 #photos1left #photos1lefttopimg img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main #view5 #photos1 #photos1left #photos1lefttopimg #photos1lefttop {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+main #view5 #photos1 #photos1left #photos1lefttopimg #photos1lefttop #photosleftelem {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+main #view5 #photos1 #photos1left #photos1lefttopimg #photos1lefttop #photosleftelem .topleftimgs {
+  height: 10vh;
+  position: absolute;
+}
+main #view5 #photos1 #photos1left #photos1lefttopimg #photos1lefttop #photosleftelem .topleftimgs img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main #view5 #photos1 #photos1left #photos1lefttopimg #photos1lefttop #photosleftelem .topleftimgs:nth-child(1) {
+  top: 30%;
+  left: 60%;
+  z-index: 5;
+  transform: rotate(30deg);
+}
+main #view5 #photos1 #photos1left #photos1lefttopimg #photos1lefttop #photosleftelem .topleftimgs:nth-child(2) {
+  top: 30%;
+  left: 38%;
+  z-index: 4;
+  transform: rotate(-20deg);
+}
+main #view5 #photos1 #photos1left #photos1lefttopimg #photos1lefttop #photosleftelem .topleftimgs:nth-child(3) {
+  top: 13%;
+  left: 24%;
+  z-index: 3;
+  transform: rotate(-10deg);
+}
+main #view5 #photos1 #photos1left #photos1lefttopimg #photos1lefttop #photosleftelem .topleftimgs:nth-child(4) {
+  top: 11%;
+  left: 50%;
+  z-index: 2;
+  transform: rotate(20deg);
+}
+main #view5 #photos1 #photos1left #photos1lefttopimg #photos1lefttop #photosleftelem .topleftimgs:nth-child(5) {
+  top: 33%;
+  left: 15%;
+  z-index: 1;
+  rotate: -20deg;
+}
+main #view5 #photos1 #photos1leftend {
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+main #view5 #photos1 #photos1leftend h1 {
+  text-align: center;
+  font-family: inter;
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+main #view5 #photos1 #photos1leftend h3 {
+  text-align: center;
+  font-family: inter;
+  font-size: 1rem;
+  font-weight: 400;
+  color: #6a6a6b;
+}
+main #view5 #photos1right {
+  padding: 2rem 2rem;
+  width: 100%;
+  position: relative;
+}
+main #view5 #photos1right img {
+  border-radius: 10px;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main #view5 #photos1right #photos1righttop {
+  position: absolute;
+  bottom: 15%;
+  left: 10%;
+  width: 80%;
+}
+main #view5 #photos1right #photos1righttop h1 {
+  font-family: inter;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+}
+
+@media (min-width: 1199px) {
+  main #view1 {
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+  }
+  main #view1 img {
+    height: 100%;
+    width: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+    -o-object-position: top;
+       object-position: top;
+    transform: scale(1);
+  }
+  main #view1 #view1nav {
+    position: absolute;
+    display: flex;
+    width: 100%;
+    color: white;
+    background: transparent;
+    box-sizing: border-box;
+  }
+  main #view1 #view1nav1 {
+    width: 26vw;
+    flex-shrink: 0;
+  }
+  main #view1 #view1nav1 #box {
+    top: 5%;
+    left: 8%;
+  }
+  main #view1 #view1nav2 {
+    width: 24vw;
+    flex-shrink: 0;
+  }
+  main #view1 #view1nav3 {
+    width: 24vw;
+    flex-shrink: 0;
+  }
+  main #view1 #view1nav4 {
+    flex-grow: 1;
+    position: relative;
+    display: flex;
+    align-items: baseline;
+    gap: 11rem;
+  }
+  main #view1 #view1nav4 h2 {
+    display: block;
+    margin: 0;
+  }
+  main #view1 #view1nav4 #box {
+    top: 5%;
+    right: 8%;
+  }
+  main #view1 #view1nav1,
+  main #view1 #view1nav2,
+  main #view1 #view1nav3,
+  main #view1 #view1nav4 {
+    height: 100vh;
+    padding-top: 3rem;
+    border-left: 0.1px solid #d6dce1;
+    box-sizing: border-box;
+    line-height: 1.7;
+  }
+  main #view1 #view1nav1 h2,
+  main #view1 #view1nav2 h2,
+  main #view1 #view1nav3 h2,
+  main #view1 #view1nav4 h2 {
+    font-family: inter;
+    font-size: 0.8rem;
+  }
+  main #view1 #view1nav2,
+  main #view1 #view1nav3 {
+    display: block !important;
+  }
+  main #view1 #view1svg {
+    width: 5.4rem;
+    height: 5.4rem;
+  }
+  main #view1 #view1text1 {
+    bottom: 38%;
+  }
+  main #view1 #view1text1 h1 {
+    font-size: 1.7rem;
+  }
+  main #view1 #view1textContainer {
+    bottom: 10vh;
+  }
+  main #view1 #view1textContainer #view1text2 {
+    margin-top: -9vw;
+  }
+  main #view1 #view1textContainer #view1text2 #view1text2svg {
+    width: 30vw; /* Increase the container size */
+    height: 30vw; /* Maintain aspect ratio */
+  }
+  main #view1 #view1textContainer #view1text2 #view1text2svg svg {
+    width: 100%;
+    height: 100%;
+  }
+  main #view1 #view1textContainer #view1text2 #view1text2svg svg rect {
+    stroke-width: 2.5vw; /* Try 5vw or a fixed value like 5px */
+  }
+  main #view1 #view1textContainer #view1text3 {
+    margin-top: -2vw;
+  }
+  main #view1 #view1textContainer #view1text3 h1 {
+    font-size: 9vw;
+    letter-spacing: -0.5rem;
+  }
+  main #view1 #box1 {
+    bottom: 5%;
+    left: 2%;
+  }
+  main #view1 #box2 {
+    bottom: 5%;
+    right: 2%;
+  }
+  main #view2 {
+    padding: 0rem 2rem;
+    width: 100%;
+  }
+  main #view2 #view2topsvg {
+    width: 100%;
+    padding-top: 0.7vw;
+  }
+  main #view2 #view2topsvg svg {
+    aspect-ratio: 1/1;
+    width: 100%;
+  }
+  main #view2 #view2toptext {
+    display: grid;
+    grid-template-columns: 30% auto 1fr;
+    grid-template-rows: auto auto;
+    align-items: center;
+    gap: 1rem;
+  }
+  main #view2 #view2toptext #view2toptext1 {
+    width: 100%;
+    padding-top: 3vw;
+  }
+  main #view2 #view2toptext #view2toptextsvg {
+    padding-bottom: 4vw;
+  }
+  main #view2 #view2toptext #view2toptext2 {
+    width: 100%;
+  }
+  main #view2 #view2toptext #view2toptext2 h1 {
+    font-size: 5rem;
+    letter-spacing: -0.4rem;
+    font-weight: 500;
+  }
+  main #view2 #view2toptext #view2toptext3 {
+    margin-top: -1.8rem;
+    grid-column: 1/-1;
+    width: 100%;
+  }
+  main #view2 #view2toptext #view2toptext3 h1 {
+    font-size: 5rem;
+    letter-spacing: -0.4rem;
+    font-weight: 500;
+  }
+  main #view3 {
+    padding: 6rem 7rem;
+    display: flex;
+    width: 100%;
+    gap: 3.5rem;
+  }
+  main #view3 #view3left {
+    width: 65%;
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  main #view3 #view3left #view3text {
+    display: flex;
+    align-items: center;
+    padding-bottom: 2rem;
+  }
+  main #view3 #view3left #view3text #view3text1 {
+    width: 50%;
+  }
+  main #view3 #view3left #view3text #view3text1 h1 {
+    width: 78%;
+    font-family: inter;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #6a6a6b;
+  }
+  main #view3 #view3left #view3text #view3text2 {
+    width: 50%;
+  }
+  main #view3 #view3left #view3text #view3text2 #view3text2img {
+    width: 17%;
+  }
+  main #view3 #view3left #view3text #view3text2 #view3text2img img {
+    border-radius: 50%;
+    width: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  main #view3 #view3left #view3text #view3text2 #view3text2main #view3text2mid h1 {
+    font-size: 0.9rem;
+    width: 75%;
+    font-weight: 500;
+    color: #6a6a6b;
+  }
+  main #view3 #view3right {
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  main #view3 #view3right #view3section1 {
+    padding: 0.5rem 0.5rem;
+    background-color: white;
+    border-radius: 10px;
+  }
+  main #view3 #view3right #view3section1 #view3righttop #view3rightimgtop {
+    width: 65%;
+  }
+  main #view3 #view3right #view3section1 #view3rightbottom #view3rightbottom1 h1 {
+    font-size: 1.2rem;
+  }
+  main #view4 {
+    height: 180vh;
+  }
+  main #view4 #view4imgs {
+    height: 100%;
+  }
+  main #view4 #view4imgs #mainview4 {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  main #view4 #view4imgs #view4main {
+    height: 100%;
+    display: flex;
+  }
+  main #view4 #view4imgs #view4main #view4left {
+    width: 50%;
+    height: 95%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  main #view4 #view4imgs #view4main #view4left #view4lefttop {
+    padding: 8rem 1rem;
+  }
+  main #view4 #view4imgs #view4main #view4left #view4lefttop #view4top1 h1 {
+    font-size: 4.5rem;
+  }
+  main #view4 #view4imgs #view4main #view4left #view4lefttop #view4top2 {
+    width: 69%;
+    padding-top: 2.5rem;
+  }
+  main #view4 #view4imgs #view4main #view4left #view4lefttop #view4top2 h1 {
+    font-size: 1.5rem;
+  }
+  main #view4 #view4imgs #view4main #view4left #view4leftbottom h1 {
+    font-size: 1.5rem;
+  }
+  main #view4 #view4imgs #view4main #view4right {
+    padding: 8rem 0rem;
+    width: 50%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  main #view4 #view4imgs #view4main #view4right .view4elem {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 40% 40%;
+    grid-template-rows: auto 1fr;
+  }
+  main #view4 #view4imgs #view4main #view4right .view4elem .view4elemtop {
+    width: 60%;
+  }
+  main #view4 #view4imgs #view4main #view4right .view4elem .view4elemmid {
+    width: 100%;
+    grid-column: 1/span 2;
+    grid-row: 2;
+  }
+  main #view4 #view4imgs #view4main #view4right .view4elem .view4elemmid h1 {
+    font-size: 1.4rem;
+    font-weight: 600;
+  }
+  main #view4 #view4imgs #view4main #view4right .view4elem .view4elemmid h2 {
+    padding-top: 0.5rem;
+    font-size: 0.8rem;
+  }
+  main #view4 #view4imgs #view4main #view4right .view4elem .view4elemend {
+    width: 100%;
+    grid-column: 2;
+    grid-row: 1;
+    display: flex;
+    justify-content: end;
+  }
+  main #view4 #view4imgs #view4main #view4right .view4elem:nth-child(4) {
+    border-top: 1px solid #424242;
+  }
+  main #view4 #view4imgs #view4box1 {
+    left: 3%;
+    top: 4%;
+  }
+  main #view4 #view4imgs #view4box2 {
+    right: 3%;
+    top: 4%;
+  }
+  main #view4 #view4imgs #view4box3 {
+    bottom: 2%;
+    left: 3%;
+  }
+  main #view4 #view4imgs #view4box4 {
+    bottom: 2%;
+    right: 3%;
+  }
+  main #view5 {
+    padding-top: 10rem;
+  }
+  main #view5 #view5top h1 {
+    font-size: 5rem;
+    letter-spacing: -0.3rem;
+    font-weight: 500;
+    line-height: 4.5rem;
+  }
+  main #view5 #view5top h2 {
+    width: 65%;
+    padding-top: 3rem;
+    font-size: 1.5rem;
+    letter-spacing: -0.1rem;
+    font-weight: 500;
+  }
+  main #view5 #photos1 {
+    display: flex;
+    align-items: center;
+    padding: 0 2rem;
+  }
+  main #view5 #photos1 #photos1left {
+    width: 45%;
+    height: 100%;
+  }
+  main #view5 #photos1 #photos1left #photos1lefttopimg {
+    padding-top: 0rem;
+    width: 100%;
+    height: 60vh;
+    overflow: hidden;
+  }
+  main #view5 #photos1 #photos1left #photos1lefttopimg img {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  main #view5 #photos1 #photos1left #photos1lefttopimg #photos1lefttop #photosleftelem .topleftimgs {
+    height: 16vh;
+    position: absolute;
+  }
+  main #view5 #photos1 #photos1left #photos1lefttopimg #photos1lefttop #photosleftelem .topleftimgs img {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+    border-radius: 10px;
+  }
+  main #view5 #photos1 #photos1left #photos1lefttopimg #photos1lefttop #photosleftelem .topleftimgs:nth-child(1) {
+    top: 40%;
+    left: 65%;
+    z-index: 5;
+    transform: rotate(30deg);
+  }
+  main #view5 #photos1 #photos1left #photos1lefttopimg #photos1lefttop #photosleftelem .topleftimgs:nth-child(2) {
+    top: 25%;
+    left: 50%;
+    z-index: 4;
+    transform: rotate(-20deg);
+  }
+  main #view5 #photos1 #photos1left #photos1lefttopimg #photos1lefttop #photosleftelem .topleftimgs:nth-child(3) {
+    top: 8%;
+    left: 35%;
+    z-index: 3;
+    transform: rotate(-10deg);
+  }
+  main #view5 #photos1 #photos1left #photos1lefttopimg #photos1lefttop #photosleftelem .topleftimgs:nth-child(4) {
+    top: 3%;
+    left: 60%;
+    z-index: 2;
+    transform: rotate(20deg);
+  }
+  main #view5 #photos1 #photos1left #photos1lefttopimg #photos1lefttop #photosleftelem .topleftimgs:nth-child(5) {
+    top: 30%;
+    left: 34%;
+    z-index: 1;
+    rotate: -20deg;
+  }
+  main #view5 #photos1 #photos1leftend {
+    position: absolute;
+    bottom: 0;
+    left: 6%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+  main #view5 #photos1 #photos1leftend h1 {
+    font-size: 4rem;
+  }
+  main #view5 #photos1 #photos1leftend h2 {
+    letter-spacing: -0.1rem;
+  }
+  main #view5 #photos1 #photos1right {
+    width: 55%;
+  }
+}/*# sourceMappingURL=style.css.map */

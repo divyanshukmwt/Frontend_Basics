@@ -1,0 +1,540 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+#page1{
+    height: 100%;
+    width: 100%;
+    position: relative;
+    padding: 0.5px;
+}
+#nav{
+    margin-top: .5vw;
+    height: 10%;
+    width: 100%;
+    padding-left: 3vw;
+    display: flex;
+}
+#img1{
+    height: 100%;
+    width: 17%;
+}
+#img1 img{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+#navpart1{
+    height: 100%;
+    width: 65%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: Work sans;
+    margin-left: 5vw;
+}
+#navpart1 h3{
+    margin-top: 0.7vw;
+    font-weight: 500;
+    font-size: 1.2vw;
+    transition: all ease-in-out 0.2s;
+}
+#navpart1 h3:hover{
+    color: #7b7194;
+    cursor: pointer;
+}
+#navpart2{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 1.5vw;
+    padding-right: 4vw;
+    font-family: Work sans;
+}
+#navpart2 h3{
+    margin-top: 0.7vw;
+    font-weight: 600;
+    font-size: 1.2vw;
+}
+#navpart2 h3:nth-child(1) {
+    transition: all ease-in-out 0.2s;
+}
+#navpart2 h3:nth-child(1):hover{
+    color: #7b7194;
+    cursor: pointer;
+}
+#navpart2 h3:nth-child(2) {
+    border-radius: 50px;
+    border: 2px solid black;
+    padding: 1vw 1.5vw; 
+    color: white;
+    background-color: black;
+    transition: all ease-in-out 0.2s;
+}
+#navpart2 h3:nth-child(2):hover{
+    background-color: #565564;
+    border: 2px solid #565564;
+    cursor: pointer;
+}
+#page1middle {
+    margin-top: 1vw;
+    height: 70%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#page1middle h1{
+    text-align: center;
+    font-size: 5vw;
+    font-family: noto serif ahom;
+    font-weight: 400;
+    line-height: 7vw;
+}
+#page1middle h3{
+    text-align: center;
+    font-family: Work sans;
+    font-weight: 400;
+}
+#middlenav{
+    margin-top: 3vw;
+    height: 2vw;
+    width: 55%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2vw 2.2vw;
+    border-radius: 50px;
+    background-color: rgb(241, 241, 241);
+    border: 2px solid transparent;
+    transition: all ease-in-out 0.3s;
+}
+#middlenav:hover{
+    border: 2px solid #faebf9;
+    background-color: white;
+}
+#middlenav1 h4{
+    font-weight: 400;
+    font-family: Work sans;
+    word-spacing: -2px;
+    font-size: 1.1vw;
+}
+#middlenav2{
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+    margin-right: -1.5vw;
+}
+#middlenav2 h3{
+    font-size: 1.4vw
+}
+#middlenav2 h3:nth-child(2){
+    padding: 10px 10px;
+    border-radius: 50%;
+    background-color: #ec5e95;
+    color: white;
+}
+#middlenav2 h3:nth-child(1):hover{
+    color: #6e6d7a;
+    cursor: pointer;
+}
+#middlenav2 h3:nth-child(2):hover{
+    background-color: #f76aa0;
+    cursor: pointer;
+}
+#middle2{
+    height: vw;
+    width: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 3vw;
+    font-family: work sans;
+}
+#middle2 h4{
+    font-weight: 400;
+    height: 100%;
+    background-color: rgb(241, 241, 241);
+    padding: 5px 10px;
+    border-radius: 50px;
+    gap: 1vw;
+    font-size: 1.1vw;
+}
+#middle2 h3{
+    color: #9890ac;
+    background-color: transparent;
+    font-size: 1.3vw;
+    margin-right: 1vw;
+}
+#middle2 h4:hover{
+    background-color: rgb(248, 246, 246);
+    cursor: pointer;
+}
+#middle3{
+    margin-top: 4vw;
+    height: 2vw;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    font-family: work sans;
+}
+#m1{
+    margin-right: 2vw;
+    height: 100%;
+    width: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+#m1 h3{
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 2px solid #e9e9eb;
+    font-weight: 400;
+    font-size: 1.2vw;
+    letter-spacing: -.5px;
+    transition: all ease-in-out 0.3s;
+    cursor: pointer;
+}
+#m2{
+    margin-right: 7vw;
+    height: 100%;
+    width: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+#m2 h3{
+    font-weight: 500;
+    font-size: 1.2vw;
+    letter-spacing: -.5px;
+    cursor: pointer;
+}
+#m2 h3:hover{
+    color: #6e6d7a;
+}
+#m3{
+    margin-right: 1vw;
+    height: 100%;
+    width: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 2vw;
+}
+#m3 h3{
+    cursor: pointer;
+    padding: 10px 14px;
+    border-radius: 50px;
+    border: 2px solid #e9e9eb;
+    font-weight: 400;
+    font-size: 1.2vw;
+}
+#m3 h3:hover{
+    border: 2px solid #dbdbde;
+}
+#page2 {
+    margin-top: -5vw;
+    height: 170%;
+    width: 100%;
+    padding: 5vw;
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 40px; 
+    justify-content: space-between; 
+}
+.box {
+    height: 300px;
+    width: 350px;
+    border-radius: 10px;
+    overflow: hidden;
+    font-family: work sans;
+    position: relative;
+    cursor: pointer;
+}
+.imgcontainer{
+    height: 90%;
+    width: 100%;
+    background-color: black;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.imgcontainer img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.boxbottom2{
+    height: 10%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 3px;
+}
+.boxbottom2part1{
+    display: flex;
+    align-items: center;
+}
+.boxbottom2part1 h5{
+    margin-top: .3vw;
+    margin-left: 10px;
+    font-size: 1.2vw;
+    font-weight: 400;
+}
+.boxbottom2part1 h6{
+    margin-top: .3vw;
+    margin-left: 6px;
+    font-weight: 700;
+    color: white;
+    padding: 5px 5px;
+    background-color: #cccccc;
+    border-radius:5px;
+}
+.boxbottom2part1 h6:hover{
+    background-color: black;
+    cursor: pointer;
+}
+.imgcontainerbottom{
+    margin-top: .3vw;
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: relative;
+}
+.imgcontainerbottom img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.boxbottom2part2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    gap: 7px;
+    height: 100%;
+    color: #9e9ea7;
+}
+.boxbottom2part2 h5{
+    font-weight: 400;
+    font-size: 1.1vw;
+}
+.ri-heart-3-fill{
+    font-size: 1.3vw;
+}
+.ri-eye-fill{
+    font-size: 1.3vw;
+}
+.ri-heart-3-fill:hover{
+    color: #ea64d9;
+    cursor: pointer;
+}
+.boxbottom {
+    width: 100%;
+    height: 40%;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.785));
+    position: absolute;
+    bottom: 10%;
+    opacity: 0; /* Start hidden */
+    transition: all ease-in-out 0.4s;
+    border-radius: 10px;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.boxbottom h3{
+    margin-left: 1vw;
+    margin-right: 1vw;
+    color: white;
+    font-weight: 500;
+}
+.boxbottom i{
+    padding: 6px 6px;
+    border-radius: 50%;
+    background-color: white;
+    color: black;
+    font-weight: 400;
+}
+.box:hover .boxbottom {
+    opacity: 1;
+}
+.boxbottom i:hover{
+    color: #6e6d7a;
+    cursor: pointer;
+}
+#m1 h3:hover{
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+}
+/* Overall container */
+/* Overall container */
+#page3 {
+    height: 80%;
+    width: 100%;
+}
+
+#middletext {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#middletext h2 {
+    text-align: center;
+    width: fit-content;
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border-radius: 50px;
+    font-size: 1.2vw;
+    font-family: "Work Sans", sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+#middletext h2:hover {
+    background-color: #565564;
+}
+
+/* Scrolling section */
+#scroll {
+    margin-top: 4vw;
+    overflow: hidden; /* Hide overflowing elements */
+    padding: 20px 0;
+    position: relative;
+    width: 100%; /* Full width of the screen */
+    display: flex;
+}
+
+/* Image container */
+#container {
+    display: flex; /* Place images horizontally */
+    animation: slide 25s linear infinite; /* Smooth infinite animation */
+}
+
+/* Individual images */
+#container img {
+    height: 14vw;
+    width: 19vw;
+    margin: 0 20px;
+    border-radius: 10px;
+    object-fit: cover; /* Ensure images fit nicely */
+    cursor: pointer;
+}
+.img h3{
+    font-family: work sans;
+    font-size: 1.1vw;
+    font-weight: 500;
+    margin-left: 2vw;
+    margin-top: 1vw;
+}
+
+/* Pause animation on hover */
+#scroll:hover #container {
+    animation-play-state: paused;
+}
+
+/* Keyframes for the scrolling effect */
+@keyframes slide {
+    from {
+        transform: translateX(0); /* Start at the initial position */
+    }
+    to {
+        transform: translateX(-100%); /* Move halfway across (adjust based on duplication) */
+    }
+}
+#footer{
+    height: 40%;
+    width: 100%;
+}
+#top{
+    margin-top: 2vw;
+    height: 50%;
+    width: 100%;
+    display: flex;
+}
+#t1{
+    height: 100%;
+    width: 15%;
+}
+#t1container{
+    margin-left: 2vw;
+    height: 60%;
+    width: 60%;
+}
+#t1container img{
+    height: 100%;
+    width: 100%;
+object-fit: contain;
+cursor: pointer;
+}
+#t2{
+    height: 100%;
+    width: 65%;
+    display: flex;
+    padding-top: 2.5vw;
+    justify-content: space-around;
+    font-family: work sans;
+}
+#t2 h3{
+    font-weight: 500;
+    font-size: 1.3vw;
+    cursor: pointer;
+}
+#t3
+{
+    height: 100%;
+    width: 20%;
+    display: flex;
+    padding-top: 2.5vw;
+    padding-left: 5vw;
+    gap: 15px;
+}
+#t3 h3{
+    font-size: 1.6vw;
+    cursor: pointer;
+}
+#bottom{
+    height: 50%;
+    width: 100%;
+    display: flex;
+}
+#b1{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    padding-left: 2vw;
+    gap: 15px;
+    font-family: work sans;
+}
+#b1 h3{
+    font-size: 1.1vw;
+    font-weight: 400;
+    color: #6e6d7a;
+    cursor: pointer;
+}
+#b2{
+    height: 100%;
+    width: 50%; 
+    display: flex;
+    align-items: center;
+    padding-left: 13vw;
+    gap: 20px;
+    font-family: work sans;
+}
+#b2 h3{
+    font-size: 1.1vw;
+    font-weight: 400;
+    color: #6e6d7a;
+    cursor: pointer;
+}

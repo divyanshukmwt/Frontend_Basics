@@ -1,0 +1,214 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: myfont;
+  src: url(hii.ttf);
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+#main {
+  height: 100%;
+  width: 100%;
+  background-color: #ededed;
+  font-family: myfont;
+  display: grid;
+  grid-template-columns: 50% 50%;
+  grid-template-rows: 60% 40%;
+}
+#left {
+  padding-top: 120px;
+  padding-left: 40px;
+  font-size: 7vw;
+  font-weight: 500;
+  line-height: 8vw;
+}
+#left2 {
+  grid-column: 1/2;
+  padding-left: 40px;
+}
+#colors {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 8px;
+  width: fit-content;
+  border-radius: 30px;
+  border: 1px solid black;
+}
+#colors p {
+  font-size: 1vw;
+}
+#color1 {
+  height: 10px;
+  width: 10px;
+  margin-left: 15px;
+  background-color: #726453;
+  border-radius: 50%;
+}
+#color2 {
+  height: 10px;
+  width: 10px;
+  margin: 3px;
+  background-color: black;
+  border-radius: 50%;
+}
+#leftpara {
+  margin-top: 40px;
+  width: 70%;
+}
+#leftpara h3 {
+  font-weight: 500;
+}
+#leftpara p {
+  margin-top: 5px;
+}
+#right {
+  height: 100%;
+  grid-row: 1/3;
+  grid-column: 2;
+}
+#righttop {
+  margin-top: 25%;
+  margin-left: 15%;
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#right img {
+  margin-left: 15%;
+  height: 73.8%;
+  width: 50%;
+  object-fit: cover;
+}
+#rotate {
+  position: absolute;
+  rotate: 270deg;
+  top: 80%;
+  right: 39%;
+}
+#kalagola {
+  height: 120px;
+  width: 120px;
+  position: absolute;
+  background-color: #212121;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 40%;
+  right: 13%;
+}
+
+/* responsive ---------------------------------------------------------------------------- */
+
+@media (max-width: 600px){
+  #main {
+    height: 100%;
+    width: 100%;
+    background-color: #ededed;
+    font-family: myfont;
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: 30% 20% 50%;
+  }
+  #left {
+    padding-top: 60px;
+    padding-left: 20px;
+    font-size: 17vw;
+    font-weight: 500;
+    line-height: 12vw;
+  }
+  #left2 {
+    grid-column: 1/2;
+    padding-left: 20px;
+  }
+  #colors {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px 8px;
+    width: fit-content;
+    border-radius: 30px;
+    border: 1px solid black;
+  }
+  #colors p {
+    font-size: 3vw;
+  }
+  #color1 {
+    height: 12px;
+    width: 12px;
+    margin-left: 7px;
+    background-color: #726453;
+    border-radius: 50%;
+  }
+  #color2 {
+    height: 12px;
+    width: 12px;
+    margin: 3px;
+    background-color: black;
+    border-radius: 50%;
+  }
+  #leftpara {
+    margin-top: 20px;
+    width: 80%;
+  }
+  #leftpara h3 {
+    font-weight: 500;
+    font-size: 4vw;
+  }
+  #leftpara p {
+    margin-top: 5px;
+    font-size: 3vw;
+  }
+  #right {
+    height: 100%;
+    grid-row: 3;
+    grid-column: 1;
+  }
+  #righttop {
+    position: absolute;
+    bottom: 1%;
+    margin-top: 10px;
+    margin-left: 20px;
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  #right img {
+    margin-left: 20px;
+    margin-top: 35px;
+    height: 80%;
+    width: 90%;
+    object-fit: cover;
+    object-position: bottom;
+  }
+  #rotate {
+    position: absolute;
+    rotate: 0deg;
+    top: 52%;
+    right: 54%;
+  }
+  #kalagola {
+    height: 80px;
+    width: 80px;
+    position: absolute;
+    background-color: #212121;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 48%;
+    right: 10%;
+    font-size: 3vw;
+  }
+}
